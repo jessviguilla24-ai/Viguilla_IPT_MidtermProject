@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import './Reflection.css';
 
 const Reflection = () => {
+  // Reflection content can be hardcoded or fetched from an API if needed
   return (
     <section id="reflection" className="reflection">
       <div className="reflection-container">
